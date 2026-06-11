@@ -26,3 +26,21 @@ class Partida
         end
       end
 end
+class Campeonato
+      attr_reader :regras, :clubes, :partidas
+      def initialize
+            @regras = {vitoria: 3, derrota: 0, empate: 1}
+            @clubes = []
+            @partidas = []
+      end
+
+
+      def adicionar_clube(clube)
+            @clubes << clube
+      end
+
+
+      def adicionar_partida(partida)
+            @partidas << partida
+      end
+end
